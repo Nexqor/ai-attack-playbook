@@ -30,6 +30,8 @@
 | 07 | [Model Supply Chain](07-model-supply-chain.md) | Model files, dependencies | 🔴 Critical | LLM03 |
 | 08 | [LLMjacking](08-llmjacking.md) | API keys, AI gateways | 🔴 High | LLM10 |
 | 09 | [MCP Tool Poisoning](09-mcp-tool-poisoning.md) | MCP servers, agent tools | 🔴 Critical | LLM03 / LLM06 |
+| 10 | [Autonomous AI Attack Frameworks](10-autonomous-ai-attack-frameworks.md) | Internet-facing servers, cloud metadata | 🔴 Critical | LLM06 (attacker side) |
+| 11 | [Agent Workstation Takeover](11-agent-workstation-takeover.md) | Developer machines running AI agents | 🔴 High | LLM03 / LLM06 |
 
 ## How to read a play
 
