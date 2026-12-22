@@ -13,7 +13,7 @@ Attackers steal access to your LLMs and resell it. You get the bill, sometimes s
 
 ## Real-world examples (2026)
 - **Fireworks AI:** a financially motivated group seeking to resell LLM access exposed keys, partial model weights, datasets and Notion AI chats ([The Hacker News](https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html)).
-- **LiteLLM CVE-2026-40217:** a `/key/regenerate` flaw used to escalate to proxy admin credentials.
+- **LiteLLM CVE-2026-40217:** a sandbox escape in `POST /guardrails/test_custom_code` gives code execution in the AI gateway (proxy-admin credential required by default). CISA added it to its exploited list on 2026-11-18 ([GitHub Advisory](https://github.com/advisories/GHSA-wxxx-gvqv-xp7p)).
 - **Amazon, Nov 16:** AI agents found hunting provider keys across exposed LiteLLM, Dify, Ollama and similar apps ([The Hacker News](https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html)).
 
 ## Detection
